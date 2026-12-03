@@ -1,0 +1,106 @@
+{
+ "page": "media-1-16",
+ "dataUrl": "https://script.google.com/macros/s/AKfycbz8vxZEOrh0LgZvn-rfFDQxXb1NZRUleMhZlLAEhfvzB1-UUfWUClSH8b_6JVP3pdeX/exec",
+ "title": "Media · Gold Cup 1/16",
+ "sub": "Official SSL Gold Cup video, graphics and athlete portraits. Browse by team, by group or by folder.",
+ "theme": {
+  "h1": "#14532d",
+  "acc": "#166534",
+  "h3": "#22c55e",
+  "t1": "#f0fdf4",
+  "t2": "#bbf7d0",
+  "t3": "#14532d"
+ },
+ "groups": {
+  "A": [
+   "ECU",
+   "EST",
+   "HUN",
+   "TAH"
+  ],
+  "B": [
+   "CHI",
+   "MAS",
+   "POR",
+   "RSA"
+  ],
+  "C": [
+   "JPN",
+   "LTU",
+   "MYA",
+   "THA"
+  ],
+  "D": [
+   "CZE",
+   "PER",
+   "UKR",
+   "URU"
+  ]
+ },
+ "names": {
+  "CHI": "Chile",
+  "CZE": "Czechia",
+  "ECU": "Ecuador",
+  "EST": "Estonia",
+  "HUN": "Hungary",
+  "JPN": "Japan",
+  "LTU": "Lithuania",
+  "MAS": "Malaysia",
+  "MYA": "Myanmar",
+  "PER": "Peru",
+  "POR": "Portugal",
+  "RSA": "South Africa",
+  "TAH": "Tahiti",
+  "THA": "Thailand",
+  "UKR": "Ukraine",
+  "URU": "Uruguay"
+ },
+ "folders": [
+  {
+   "id": "1KDkbvdVkss_f_ZTXzPh6coLLG4mGuimz",
+   "label": "Interviews",
+   "orig": "01.ITVs"
+  },
+  {
+   "id": "1J9J1ti5u9unSxCCTnBS7TfzzjK6XdY-n",
+   "label": "Highlights",
+   "orig": "02.HighLights"
+  },
+  {
+   "id": "13OeWPhin9P7tnmrB6vECP3UA2B2t2aMT",
+   "label": "Rough Cuts",
+   "orig": "03.RoughCuts"
+  },
+  {
+   "id": "1Moc4NKhap4mwXGXumZ_IJVv-8SsCe6h-",
+   "label": "Broadcast Footage – Selects",
+   "orig": "04.Selects"
+  },
+  {
+   "id": "1MxatK53a3i4MEnJRiyzYNUfh9LyO0OTQ",
+   "label": "News Package",
+   "orig": "05.VNR"
+  },
+  {
+   "id": "1v_Yy-siym9zrfqvQaJy2ZKDYM14bQ_uR",
+   "label": "Results & Graphics",
+   "orig": "09.Results and graphics"
+  },
+  {
+   "id": "1TTCcWD_fv1vJXwJyn4uKubh8oAJUMOe7",
+   "label": "Social Media Clips",
+   "orig": "06.Socials"
+  },
+  {
+   "id": "1ZdWIkBor0Zk_OTmvFuWtxvFxWq9-gA_4",
+   "label": "Athlete Portraits",
+   "orig": "0.Athletes"
+  }
+ ],
+ "defaultMode": "group",
+ "tabs": [
+  "group",
+  "team",
+  "folder"
+ ]
+}

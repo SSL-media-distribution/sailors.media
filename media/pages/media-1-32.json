@@ -1,0 +1,101 @@
+{
+ "page": "media-1-32",
+ "dataUrl": "https://script.google.com/macros/s/AKfycbz8vxZEOrh0LgZvn-rfFDQxXb1NZRUleMhZlLAEhfvzB1-UUfWUClSH8b_6JVP3pdeX/exec",
+ "title": "Media · Gold Cup 1/32",
+ "sub": "Official SSL Gold Cup video, graphics and athlete portraits. Browse by team, by group or by folder.",
+ "theme": {
+  "h1": "#0b1f3a",
+  "acc": "#1d5fa8",
+  "h3": "#3b82f6",
+  "t1": "#eff6ff",
+  "t2": "#bfdbfe",
+  "t3": "#1e3a8a"
+ },
+ "groups": {
+  "A": [
+   "ANT",
+   "COL",
+   "POR",
+   "UKR"
+  ],
+  "B": [
+   "GRE",
+   "KOR",
+   "LTU",
+   "TAH"
+  ],
+  "C": [
+   "CUB",
+   "EST",
+   "MAS",
+   "SEY"
+  ],
+  "D": [
+   "MYA",
+   "OMA",
+   "SGP",
+   "URU"
+  ]
+ },
+ "names": {
+  "ANT": "Antigua and Barbuda",
+  "COL": "Colombia",
+  "CUB": "Cuba",
+  "EST": "Estonia",
+  "GRE": "Greece",
+  "KOR": "South Korea",
+  "LTU": "Lithuania",
+  "MAS": "Malaysia",
+  "MYA": "Myanmar",
+  "OMA": "Oman",
+  "POR": "Portugal",
+  "SEY": "Seychelles",
+  "SGP": "Singapore",
+  "TAH": "Tahiti",
+  "UKR": "Ukraine",
+  "URU": "Uruguay"
+ },
+ "folders": [
+  {
+   "id": "1NLmvALXXgnhGALleNkHpATIBlXP1eHoJ",
+   "label": "Interviews & News Package",
+   "orig": "01.ITVs & VNR"
+  },
+  {
+   "id": "1hPxwikHHJvtx6yL5bOAeMWJjhfj2wBbP",
+   "label": "Highlights",
+   "orig": "02.HL"
+  },
+  {
+   "id": "1nlokQi41aExLx4wwS5LmGMoU_tenNcSJ",
+   "label": "Rough Cuts",
+   "orig": "03.RCs"
+  },
+  {
+   "id": "1ySBL8ip4wIaMrDd3VZpPKxcVeLk_So1r",
+   "label": "Results & Graphics",
+   "orig": "05.Results and graphics"
+  },
+  {
+   "id": "1wP_MjW0494WeG5DERyasb5soCULPwuMF",
+   "label": "Social Media Clips",
+   "orig": "06.Socials"
+  },
+  {
+   "id": "1fIB-wmPcKCkXE6ueHMo1oFFTSwu_58vf",
+   "label": "Live Races",
+   "orig": "09.Live_Races"
+  },
+  {
+   "id": "17KYMl60Hg_ehtq909JcAVejcQFMuVxgN",
+   "label": "Athlete Portraits",
+   "orig": "Portraits"
+  }
+ ],
+ "defaultMode": "group",
+ "tabs": [
+  "group",
+  "team",
+  "folder"
+ ]
+}
